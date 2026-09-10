@@ -1,0 +1,33 @@
+name: "Modelo de Sub-Tarefa - TechToZero-BrightCity"
+description: "Modelo padrão de sub-tarefas para o Kanban da TechToZero-BrightCity."
+labels: []
+assignees: []
+projects: []
+body:     
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto e Proposta de Solução
+      description: >
+        Explique o problema, oportunidade ou objetivo de negócio.
+        Descreva, em alto nível, o valor gerado e a abordagem sugerida.
+      placeholder: |
+        Exemplo:
+        O usuário precisa que apareça os detalhes de cor do veículo no aplicativo.
+        Portanto para que isso seja possível é necessário incluir no banco de dados um campo para armazenar a cor e disponibilizar as interações nos endpoints com este campo novo.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de Aceite
+      description: >
+        Liste o que é necessário para que a tarefa seja dada como concluída e estados necessários para ela considerar-se entregue.
+      placeholder: |
+        Exemplos:
+        - [ ] Campo criado no model de vehicles;
+        - [ ] Foi incluído o novo campo de cor nos schemas de criação, listagem e edição do veículo;
+        - [ ] Os testes foram atualizados com as novas alterações
+    validations:
+      required: true
