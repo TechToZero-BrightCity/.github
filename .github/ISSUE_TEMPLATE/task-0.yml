@@ -1,6 +1,5 @@
 name: "Modelo de Tarefa Padrão - TechToZero-BrightCity"
 description: "Modelo padrão de tarefas para o Kanban da TechToZero-BrightCity."
-# title: "Titulo da Tarefa"
 labels: []
 assignees: []
 projects: []
@@ -8,11 +7,11 @@ body:
   - type: input
     id: rf
     attributes:
-      label: Código do Requisito Funcional (se existir)
+      label: Código do Requisito Funcional (se existir) ou Origem da Tarefa (Fase do Projeto, Empresa ou Pessoa)
       description: >
-        Código de referência para o requisito funcional do sistema
+        Código de referência para o requisito funcional do sistema ou Origem da Tarefa (Fase do Projeto, Empresa ou Pessoa)
       placeholder: |
-        RF1.1.1
+        Exemplos: "AUT002", "MVP", "Solicitação Fulano Empresa NOS"
     validations:
       required: false
       
@@ -24,6 +23,7 @@ body:
         Explique o problema, oportunidade ou objetivo de negócio.
         Descreva, em alto nível, o valor gerado e a abordagem sugerida.
       placeholder: |
+        Exemplo:
         O usuário precisa que apareça os detalhes de cor do veículo no aplicativo.
         Portanto para que isso seja possível é necessário incluir no banco de dados um campo para armazenar a cor e disponibilizar as interações nos endpoints com este campo novo.
     validations:
@@ -32,10 +32,11 @@ body:
   - type: textarea
     id: acceptance
     attributes:
-      label: Critérios de Aceite (Given / When / Then)
+      label: Critérios de Aceite
       description: >
-        Liste o que é necessário para que a tarefa seja dada como concluída.
+        Liste o que é necessário para que a tarefa seja dada como concluída e estados necessários para ela considerar-se entregue.
       placeholder: |
+        Exemplos:
         - [ ] Campo criado no model de vehicles;
         - [ ] Foi incluído o novo campo de cor nos schemas de criação, listagem e edição do veículo;
         - [ ] Os testes foram atualizados com as novas alterações
@@ -49,6 +50,7 @@ body:
       description: >
         Abordagem técnica, links de referência, diagramas, restrições ou decisões arquiteturais.
       placeholder: |
+        Exemplos:
         - Reutilizar `VehicleBase`
         - Adicionar testes de integração (pytest + Docker Compose)
         - Diagrama sequence em https://excalidraw.com/#json…
@@ -62,6 +64,7 @@ body:
       description: >
         Liste PRs, issues ou fatores externos necessários antes de iniciar.
       placeholder: |
+        Exemplos:
         - Merge do PR #42 (migration de banco)
         - Liberação das credenciais do provedor X
     validations:
