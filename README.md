@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="TechToZero • BrightCity" width="100%">
+  <img src="assets/logo.jpg" alt="TechToZero • BrightCity" width="100%">
   <hr>
 
   # Organização TechToZero • BrightCity
